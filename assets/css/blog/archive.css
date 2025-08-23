@@ -6,3 +6,19 @@
   margin-bottom: 10px;
   margin-top: 5px;
 }
+
+.post-year-2025 > h3 {
+  display: none;
+}
+
+.post-year-2025:nth-of-type(1) > h3 {
+  display: block;
+}
+
+.archive-post time {
+  display: none;
+}
+
+.archive-post-wrap {
+  margin-top: 2px;
+}
