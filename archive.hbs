@@ -8,7 +8,7 @@
         <h1 class="post-title">{{t 'Archive'}}</h1>
     </header>
     <div class="gh-content gh-canvas">
-      {{#get "posts"}}
+      {{#get "posts" limit=60}}
         {{#foreach posts visibility='all'}}
           <div class='archive-post-wrap post-year-{{date format='Y'}} js-post-card'>
             <h3 class='archive-post-label m-t m-b-sm fw-600'>{{date format='YYYY'}}</h3>
