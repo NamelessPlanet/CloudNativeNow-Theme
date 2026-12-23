@@ -7,18 +7,23 @@
   margin-top: 5px;
 }
 
-.post-year-2025 > h3 {
-  display: none;
-}
-
-.post-year-2025:nth-of-type(1) > h3 {
-  display: block;
-}
-
 .archive-post time {
   display: none;
 }
 
 .archive-post-wrap {
   margin-top: 2px;
+}
+
+h3.archive-post-label {
+  padding-top: 8px;
+}
+
+.post-year-2024 ~ .post-year-2024 h3,
+.post-year-2025 ~ .post-year-2025 h3,
+.post-year-2026 ~ .post-year-2026 h3,
+.post-year-2027 ~ .post-year-2027 h3,
+.post-year-2028 ~ .post-year-2028 h3,
+.post-year-2029 ~ .post-year-2029 h3 {
+  display: none;
 }
